@@ -1,0 +1,52 @@
+{
+	"sdks": [
+		{
+			"id": 1,
+			"name": "Adjust SDK",
+			"downloadURL": "https://github.com/adjust/unity_sdk/releases/download/v{0}/Adjust_v{0}.unitypackage",
+			"versions": [
+				"5.4.2"
+			]
+		},
+		{
+			"id": 2,
+			"name": "Firebase Analytics",
+			"downloadURL": "https://dl.google.com/firebase/sdk/unity/dotnet4/FirebaseAnalytics_{0}.unitypackage",
+			"versions": [
+				"13.1.0"
+			]
+		},
+		{
+			"id": 3,
+			"name": "Appflyers SDK",
+			"downloadURL": "https://codeload.github.com/AppsFlyerSDK/appsflyer-unity-plugin/zip/refs/tags/{0}",
+			"versions": [
+				"6.17.1"
+			]
+		},
+		{
+			"id": 4,
+			"name": "Applovin Max SDK",
+			"downloadURL": "https://artifacts.applovin.com/unity/com/applovin/applovin-sdk/AppLovin-MAX-Unity-Plugin-{0}-Android-12.1.0-iOS-12.1.0.unitypackage",
+			"versions": [
+				"8.3.1"
+			]
+		},
+		{
+			"id": 5,
+			"name": "IronSource SDK",
+			"downloadURL": "https://github.com/ironsource-mobile/Unity-sdk/raw/master/{0}/IronSource_IntegrationManager_v{1}.unitypackage",
+			"versions": [
+				"8.10.1"
+			]
+		},
+		{
+			"id": 6,
+			"name": "Facebook SDK",
+			"downloadURL": "https://lookaside.facebook.com/developers/resources/?id=facebook-unity-sdk-{0}.zip",
+			"versions": [
+				"18.0.0"
+			]
+		}
+	]
+}
